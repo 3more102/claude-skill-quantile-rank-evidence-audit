@@ -1,0 +1,46 @@
+test_aggregate_priority (test_audit.Tests.test_aggregate_priority) ... ok
+test_both_value_scale_mismatch (test_audit.Tests.test_both_value_scale_mismatch) ... ok
+test_directory (test_audit.Tests.test_directory) ... ok
+test_exhaustive_reference_grid (test_audit.Tests.test_exhaustive_reference_grid) ... ok
+test_fifo (test_audit.Tests.test_fifo) ... ok
+test_flags (test_audit.Tests.test_flags) ... ok
+test_full_ties (test_audit.Tests.test_full_ties) ... ok
+test_interpolation_through_zero (test_audit.Tests.test_interpolation_through_zero) ... ok
+test_invalid_claim_shapes (test_audit.Tests.test_invalid_claim_shapes) ... ok
+test_invalid_json (test_audit.Tests.test_invalid_json) ... ok
+test_invalid_sample_shapes (test_audit.Tests.test_invalid_sample_shapes) ... ok
+test_invalid_structure (test_audit.Tests.test_invalid_structure) ... ok
+test_large_sample_bound (test_audit.Tests.test_large_sample_bound) ... ok
+test_length_mismatch (test_audit.Tests.test_length_mismatch) ... ok
+test_limits (test_audit.Tests.test_limits) ... ok
+test_missing_and_contradiction (test_audit.Tests.test_missing_and_contradiction) ... ok
+test_modify_during_read (test_audit.Tests.test_modify_during_read) ... ok
+test_nearest_rank_endpoints (test_audit.Tests.test_nearest_rank_endpoints) ... ok
+test_negative_half_even (test_audit.Tests.test_negative_half_even) ... ok
+test_negative_half_up (test_audit.Tests.test_negative_half_up) ... ok
+test_negative_ties (test_audit.Tests.test_negative_ties) ... ok
+test_null_claims_review (test_audit.Tests.test_null_claims_review) ... ok
+test_out_of_sample_positive_rank_is_contradiction (test_audit.Tests.test_out_of_sample_positive_rank_is_contradiction) ... ok
+test_positive_half_modes (test_audit.Tests.test_positive_half_modes) ... ok
+test_precision_eight (test_audit.Tests.test_precision_eight) ... ok
+test_precision_only_mismatch (test_audit.Tests.test_precision_only_mismatch) ... ok
+test_precision_zero_and_carry (test_audit.Tests.test_precision_zero_and_carry) ... ok
+test_rank_mismatch_with_tied_value (test_audit.Tests.test_rank_mismatch_with_tied_value) ... ok
+test_replace_before_open (test_audit.Tests.test_replace_before_open) ... ok
+test_replace_final (test_audit.Tests.test_replace_final) ... ok
+test_same_p_multiple_claims (test_audit.Tests.test_same_p_multiple_claims) ... ok
+test_seeded_cli_oracle (test_audit.Tests.test_seeded_cli_oracle) ... ok
+test_signed_zero_equivalence (test_audit.Tests.test_signed_zero_equivalence) ... ok
+test_singleton_both_methods (test_audit.Tests.test_singleton_both_methods) ... ok
+test_stable_read (test_audit.Tests.test_stable_read) ... ok
+test_symlink (test_audit.Tests.test_symlink) ... ok
+test_tie_first_last_mismatch (test_audit.Tests.test_tie_first_last_mismatch) ... ok
+test_toward_zero_negative (test_audit.Tests.test_toward_zero_negative) ... ok
+test_type7_endpoints (test_audit.Tests.test_type7_endpoints) ... ok
+test_unreadable_no_path_echo (test_audit.Tests.test_unreadable_no_path_echo) ... ok
+test_value_only_mismatch (test_audit.Tests.test_value_only_mismatch) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests
+
+OK

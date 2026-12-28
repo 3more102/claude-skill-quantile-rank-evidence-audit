@@ -1,0 +1,12 @@
+b8ceee39815514005d0a1a1227b2049eead6d6a20e4ad4694757dadcd4a07d5c  ./.claude/skills/quantile-rank-evidence-audit/SKILL.md
+762a97b9f588b0fa12768c9222b01560fe536cd9eb1bc66d5e27a25a4d285c8c  ./.claude/skills/quantile-rank-evidence-audit/examples/fail.json
+b6cc636aa63924ff6f4654d180ffe8c705c6e5ed5ebe0c61a0f2706a196a567d  ./.claude/skills/quantile-rank-evidence-audit/examples/pass.json
+aa9df56811a9cbec61ed3cbc9bfbef7c68b166b19316c97d0ae1fc3f7a4812e5  ./.claude/skills/quantile-rank-evidence-audit/examples/review.json
+81927009eb64f4384e5ecded1cd80291d205b129ca5cf5c3b9d2c7ae4254276d  ./.claude/skills/quantile-rank-evidence-audit/references/manifest.md
+c9d7f00f8ee82de66d0ea58390707860a709c82b6720638c3a2ca883da79b7a4  ./.claude/skills/quantile-rank-evidence-audit/scripts/audit.py
+ea42a7a221757a19594203cad97e5fbc31482c1900edd8f70347a286cfd17152  ./README.md
+dc9631f173ec72ea3306ec955e0aba002cbe3d41792f89a53b03ec0e1e9683eb  ./evidence/independent_oracle.py
+e0a7f946d7e9e837f5a56ece0200b47624522e7fac10fd07936986f6a79a3680  ./evidence/independent_summary.json
+923b26870ef3786dbf1985ae68b3aeed3f843567e97923f95edb18ac14b2352d  ./evidence/native-tests.txt
+db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0  ./evidence/validator.txt
+52513f2b7efa19c4fa35e1d402f19676ea2321efd3794ebb64db82cd5f255259  ./tests/test_audit.py

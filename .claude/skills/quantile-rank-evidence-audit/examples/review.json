@@ -1,0 +1,1 @@
+{"samples":["-1.25","2.75"],"method":"type7","precision":1,"rounding":"half-up","claims":[{"id":"half","p":"0.5","reported_quantile":"0.8","lower_rank":1,"upper_rank":2,"lower_tie_first":null,"lower_tie_last":null,"upper_tie_first":2,"upper_tie_last":2}]}
